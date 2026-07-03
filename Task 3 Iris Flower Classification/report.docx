@@ -1,0 +1,27 @@
+Title
+
+Iris Flower Classification Using Machine Learning
+
+Objective
+
+Classify flowers into Setosa, Versicolor, and Virginica.
+
+Dataset
+
+Iris Dataset from Scikit-Learn.
+
+Preprocessing
+
+No missing values.
+
+Model Used
+
+Decision Tree Classifier.
+
+Results
+
+Accuracy achieved: 95%–100%.
+
+Conclusion
+
+The model successfully classified Iris flower species with high accuracy.

@@ -1,0 +1,26 @@
+Title
+
+Titanic Survival Prediction Using Machine Learning
+
+Objective
+
+Predict survival of passengers.
+
+Dataset
+
+Titanic dataset from Kaggle.
+
+Data Preprocessing
+Missing values handled.
+Gender encoded.
+Model Used
+
+Logistic Regression
+
+Accuracy
+
+80%
+
+Conclusion
+
+The model predicts whether a passenger survived with approximately 80% accuracy.

@@ -1,0 +1,27 @@
+Title
+
+Sales Prediction Using Machine Learning
+
+Objective
+
+Predict sales from advertising expenditure.
+
+Dataset
+
+Advertising Dataset.
+
+Data Preprocessing
+
+No missing values found.
+
+Model Used
+
+Linear Regression.
+
+Results
+
+Predictions closely matched actual sales.
+
+Conclusion
+
+Linear Regression effectively predicts sales using advertisement spending.

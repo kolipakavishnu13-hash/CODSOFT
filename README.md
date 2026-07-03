@@ -1,2 +1,19 @@
-# CODSOFT
-This repository contains the projects completed during my CodSoft Data Science Internship. The projects demonstrate machine learning concepts, data preprocessing, model training, evaluation, and prediction using Python and Scikit-Learn.
+# Titanic Survival Prediction
+
+This project predicts whether a passenger survived the Titanic disaster using Machine Learning.
+
+## Libraries Used
+
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Model
+
+Logistic Regression
+
+## Accuracy
+
+80%
